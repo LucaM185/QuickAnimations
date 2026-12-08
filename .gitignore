@@ -1,0 +1,10 @@
+# Only the published gallery (docs/) and the scripts are tracked.
+# Raw run output (frames, reviews, notes, ManimUI projects) stays local.
+runs/
+.claude/
+
+# OS / editor / Python
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
